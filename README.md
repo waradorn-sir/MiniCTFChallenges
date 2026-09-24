@@ -1,6 +1,6 @@
-# Mini CTF Challenges
+# Mini Offline CTF Challenges for Beginners
 
-A collection of 17 CTF (Capture The Flag) challenges built around a chained format — each flag you find becomes the password to unlock the next challenge.
+A collection of 17 CTF (Capture The Flag) challenges built around a chained format - each flag you find becomes the password to unlock the next challenge.
 
 ---
 
